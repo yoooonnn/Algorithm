@@ -1,4 +1,4 @@
-# [Unrated] 나이순 정렬 - 10814 
+# [Silver V] 나이순 정렬 - 10814 
 
 [문제 링크](https://acmicpc.net/problem/10814) 
 
