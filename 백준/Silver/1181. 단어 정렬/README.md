@@ -1,4 +1,4 @@
-# [Unrated] 단어 정렬 - 1181 
+# [Silver V] 단어 정렬 - 1181 
 
 [문제 링크](https://acmicpc.net/problem/1181) 
 
