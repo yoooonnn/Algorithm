@@ -1,19 +1,13 @@
 import sys
 input = sys.stdin.readline
-MOD = 15746
 
 N = int(input())
-pprev = 1
-prev = 2
+dp = [-1] * (N+2)
 
-if N == 1:
-    print(pprev)
-elif N == 2:
-    print(prev)
-else:
-    for i in range(3, N+1):
-        new = (pprev + prev) % MOD
-        pprev = prev
-        prev = new
+dp[1] = 1
+dp[2] = 2
 
-    print(prev)
+for i in range(3, N+1):
+    dp[i] = (dp[i-1] + dp[i-2]) % 15746
+
+print(dp[N])
