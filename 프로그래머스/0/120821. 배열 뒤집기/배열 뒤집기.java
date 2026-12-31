@@ -4,7 +4,7 @@ class Solution {
         int[] result = new int[n];
         
         for (int i = 0; i < n; i++) {
-            result[i] = num_list[(n-1-i)];
+            result[i] = num_list[n - 1 - i];
         }
         return result;
     }
